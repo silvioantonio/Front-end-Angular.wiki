@@ -17,9 +17,9 @@ Outra ferramenta é o -**Angular Snippets(version 9)**- é uma extenção para v
 
 Outra ferramenta muito importante é o -**NPM**- essa extensão serve para gerenciar as funcionalidades providas pelas bibliotecas que estao disponiveis no npm packages, para baixar e instalar esses pacotes, devemos ter esse gerenciador instalado como extensão de nossa plataforma de desenvolvimento.
 
-Todas as extensões basicas necessarias estao descritas a cima, basta colocar na aba de extensões os nomes escritos em negrito e em seguida clicar em install que a extensão sera baixada e instalada dentro do Visual Studio Code. 
+Todas as extensões basicas necessarias estao descritas a cima, basta colocar na aba de extensões os nomes escritos em negrito e em seguida clicar em install que a extensão sera baixada e instalada dentro do [Visual Studio Code](https://code.visualstudio.com/). 
 
- Antes de começarmos o desenvolvimento do projeto, é importante que voce ja tenha instalado o **NODE.JS** em sua maquina. 
+ Antes de começarmos o desenvolvimento do projeto, é importante que voce ja tenha instalado o [NODE.JS](https://nodejs.org/en/) em sua maquina. 
 
 # Passo 1: Instalando o Angular CLI
 Voce usa o Angular CLI para cirar projetos, gerar aplicações e bibliotecas, a performance ira variar a depender dos requisitos do seu projeto, em nosso caso, criaremos uma pagina **HELLO WORLD** simples, que nao incluira testes ou guarda de rotas e autenticaçao.
